@@ -89,7 +89,7 @@ List of interesting community plugins.
 - [shefing / payload-tools](https://github.com/shefing/payload-tools) - Contains a set of powerful plugins designed to enhance your Payload projects (Authorization, Authors Info, Rich-text Comments, Right Panel, Custom Version View, Cross-Collection Config, Field-type Component Override, Color Picker Field, Icon Select, Quick Filter, Reset List View, etc).
 - [Crayonan / payload-plugin-ai-localization](https://github.com/Crayonan/payload-plugin-ai-localization) - Adds an AI-powered "Translate" button to non-primary localized fields in Payload. Automatically translates content from the primary language using OpenAI or other models.
 - [s1awek / payload-ecommerce-tpay](https://github.com/s1awek/payload-ecommerce-tpay) - Tpay payment adapter for the official ecommerce plugin: BLIK, bank transfers and cards for shops selling to Polish customers.
-- [relative23 / payload-live-preview](https://github.com/relative23/payload-live-preview) - Astro-first live preview for Payload: patches the DOM in the admin iframe as you edit, for any SSR or static frontend (Astro, SvelteKit, Nuxt, Next.js, plain HTML).
+- [relative23 / payload-live-preview](https://github.com/relative23/payload-live-preview) - Live preview for server-rendered and static frontends (Astro, Next.js, SvelteKit, Nuxt, plain HTML) with in-place DOM patching, partial server re-renders, and React/Vue hooks.
 
 ## Contributing
 
